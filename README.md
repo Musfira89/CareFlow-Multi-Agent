@@ -1,11 +1,11 @@
 # CareFlow — Multi-Agent Patient Operations Platform
 
 A clinic's front office, run by a coordinated team of AI agents: patient intake,
-request routing, scheduling, follow-ups and manager insights — with a multi-role
+request routing, scheduling, follow-ups and manager insights  with a multi-role
 web UI (Patient / Front Desk / Manager) and a full audit trail.
 
 > **Demo project with synthetic data.** CareFlow performs clinic *operations*
-> only — it never gives medical advice. Anything clinical, ambiguous or urgent
+> only it never gives medical advice. Anything clinical, ambiguous or urgent
 > is escalated to a human. See "Safety design" below.
 
 ---
@@ -23,8 +23,8 @@ web UI (Patient / Front Desk / Manager) and a full audit trail.
    text       ESCALATES                              summaries)
 ```
 
-**Status:** All five agents complete — Intake, Routing, Scheduling, Follow-up
-and Insights — orchestrated by a conditional LangGraph pipeline, with three UI
+**Status:** All five agents complete  Intake, Routing, Scheduling, Follow-up
+and Insights  orchestrated by a conditional LangGraph pipeline, with three UI
 roles (Patient / Front Desk / Manager), idempotent booking, human-approval
 gates, a full audit trail, and an evaluation suite.
 
@@ -58,11 +58,11 @@ alone. Run the evals anytime with `python evals/run_evals.py`.
 
 ## Two ways to run it
 
-CareFlow ships with a production-shaped architecture — a **FastAPI backend**
-(the agents as a REST service) and a **Next.js frontend** — plus a Streamlit
+CareFlow ships with a production-shaped architecture  a **FastAPI backend**
+(the agents as a REST service) and a **Next.js frontend**  plus a Streamlit
 app for quick demos.
 
-### Option A — Full product (FastAPI + Next.js)
+### Option A  Full product (FastAPI + Next.js)
 
 ```bash
 # 1. Install and configure
@@ -80,7 +80,7 @@ npm run dev
 # open http://localhost:3000
 ```
 
-### Option B — Quick demo (Streamlit)
+### Option B  Quick demo (Streamlit)
 
 ```bash
 pip install -r requirements.txt
